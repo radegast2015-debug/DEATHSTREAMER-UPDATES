@@ -1,8 +1,8 @@
 {
   "packageName": "cz.deathstreamer.player.stable",
-  "versionCode": 205,
-  "versionName": "2.0-66-player-navigation",
-  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-66-PLAYER-NAVIGATION.apk",
-  "sha256": "1e55cedadb6d9dbd66bdf8b76dea295b876eefcd5814299697fcdfec3107d48d",
-  "size": 4549234
+  "versionCode": 206,
+  "versionName": "2.0-67-smart-billboard",
+  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-67-SMART-BILLBOARD.apk",
+  "sha256": "ad83bc43e22a61e6d3ed6587eed4c24b2f13c300b89dc4c60e636dd54b4b9d59",
+  "size": 4557426
 }
