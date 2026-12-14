@@ -1,8 +1,8 @@
 {
   "packageName": "cz.deathstreamer.player.stable",
-  "versionCode": 216,
-  "versionName": "2.0-77-back-overlay-tv",
-  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-77-TV-BACK-OVERLAY.apk",
-  "sha256": "11fb1713a41a94ab824470906a6253df5ac9a256a0395e02e996372c742492ec",
-  "size": 4524459
+  "versionCode": 217,
+  "versionName": "2.0-78-subtitle-cinema-tv",
+  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-78-TV-SUBTITLE-CINEMA.apk",
+  "sha256": "6afaaad1ae023dc390062808a28511cc5890c26648c5f739e1df7f2e3af846c4",
+  "size": 4545194
 }
