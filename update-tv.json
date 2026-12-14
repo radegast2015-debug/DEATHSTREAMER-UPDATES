@@ -1,8 +1,8 @@
 {
   "packageName": "cz.deathstreamer.player.stable",
-  "versionCode": 215,
-  "versionName": "2.0-76-remote-navigation-tv",
-  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-76-TV-REMOTE-NAVIGATION.apk",
-  "sha256": "f0e4f3702c65d2f5152795d5e6f7081e3c358f9c7db67ac74b7843c795058573",
-  "size": 4561522
+  "versionCode": 216,
+  "versionName": "2.0-77-back-overlay-tv",
+  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-77-TV-BACK-OVERLAY.apk",
+  "sha256": "11fb1713a41a94ab824470906a6253df5ac9a256a0395e02e996372c742492ec",
+  "size": 4524459
 }
