@@ -1,8 +1,8 @@
 {
   "packageName": "cz.deathstreamer.player.stable",
-  "versionCode": 218,
-  "versionName": "2.0-79-winter-metal-tv",
-  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-79-TV-WINTER-METAL.apk",
-  "sha256": "b4225a93534cfd5e2f8a80c1040a5dad70181d4f6f99a35ce8bc86a95f814243",
-  "size": 4897363
+  "versionCode": 220,
+  "versionName": "2.0-81-movie-match-tv",
+  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-81-TV-SMART-MOVIE-MATCH.apk",
+  "sha256": "e730c6ed8c5da86a7fc2a38a2d79379c0c4bef64216c397fc9863e8f3a760cb4",
+  "size": 4905555
 }
