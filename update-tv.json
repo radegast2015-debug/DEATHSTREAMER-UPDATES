@@ -1,8 +1,8 @@
 {
   "packageName": "cz.deathstreamer.player.stable",
-  "versionCode": 227,
-  "versionName": "2.0-88-ellie-discovery-tv",
-  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-88-TV-ELLIE-DISCOVERY.apk",
-  "sha256": "d63e6d2d2454b15fb405d0bfdcac3af078d7b715f04499565767f2055f866044",
-  "size": 6265626
+  "versionCode": 243,
+  "versionName": "2.0-104-smart-recommendations-tv",
+  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-104-TV-SMART-RECOMMENDATIONS.apk",
+  "sha256": "e8edbab22b272fffdebc625689e14b9a1bd3efb189e7de28ce600ce037a1cc80",
+  "size": 6290003
 }
