@@ -1,8 +1,8 @@
 {
   "packageName": "cz.deathstreamer.player.mobile",
-  "versionCode": 210,
-  "versionName": "2.0-71-webshare-library-mobile",
-  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-71-MOBILE-WEBSHARE.apk",
-  "sha256": "48dc7f37e73a3628cb3a7946b0cf5b1382bbea497e086c100a01c5f25608e777",
-  "size": 4561522
+  "versionCode": 254,
+  "versionName": "2.0-115-final-cinema-mobile",
+  "apkUrl": "https://raw.githubusercontent.com/radegast2015-debug/DEATHSTREAMER-UPDATES/main/DEATHSTREAMER-115-MOBILE-FINAL-CINEMA.apk",
+  "sha256": "4d2c5e639dd3d4b3861db2b5cbf93a65d6a06f4391f5a124b95f7cbdb8faa803",
+  "size": 4647283
 }
